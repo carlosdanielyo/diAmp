@@ -1,2 +1,2 @@
 # diAmp
-Um amplificador/Pedal virtual.
+A simple virtual amplifier/pedal.
